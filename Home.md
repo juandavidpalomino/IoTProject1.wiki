@@ -5,7 +5,7 @@ en recitos cerrados utilizando la plataforma Raspberry Pi 3, el sensor digital d
 actuador LED y una interface web local.
 
 ## Utización
-
+[[https://github.com/juandavidpalomino/repository/IoTProject1/master/public_html/docs/doc1.png|alt=octocat]]
 Use the package manager [pip](https://pip.pypa.io/en/stable/) to install foobar.
 
 ```bash
