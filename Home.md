@@ -30,7 +30,7 @@ Diagrama de comunicación entre componentes del sistema IoT:
 [[https://raw.githubusercontent.com/juandavidpalomino/IoTProject1/master/public_html/docs/doc1.jpg|alt=octocat]]
 
 Diagrama de circuitos:
-[[https://raw.githubusercontent.com/juandavidpalomino/IoTProject1/master/public_html/docs/doc2.jpg|alt=octocat]]
+[[https://raw.githubusercontent.com/juandavidpalomino/IoTProject1/master/public_html/docs/doc22.jpg|alt=octocat]]
 
 Diagrama de bloques de Node-Red:
 [[https://raw.githubusercontent.com/juandavidpalomino/IoTProject1/master/public_html/docs/doc3.png|alt=octocat]]
