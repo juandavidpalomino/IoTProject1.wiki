@@ -30,13 +30,21 @@ Diagrama de comunicación entre componentes del sistema IoT:
 [[https://raw.githubusercontent.com/juandavidpalomino/IoTProject1/master/public_html/docs/doc1.jpg|alt=octocat]]
 
 Diagrama de circuitos:
-[[https://raw.githubusercontent.com/juandavidpalomino/IoTProject1/master/public_html/docs/doc22.jpg|alt=octocat]]
+[[https://raw.githubusercontent.com/juandavidpalomino/IoTProject1/master/public_html/docs/doc23.jpg|alt=octocat]]
 
 Diagrama de bloques de Node-Red:
 [[https://raw.githubusercontent.com/juandavidpalomino/IoTProject1/master/public_html/docs/doc3.png|alt=octocat]]
 
+## Criterios de diseño
+Como criterios de diseño, optamos por una infraestructura local, y le dimos independencia al backend (manejo de información) para controlar y guardar la información de registro de forma independiente. Para la comunicación, usamos servicios REST mediante los cuales la aplicación web se conecta a la aplicación de Node-Red y mediante funciones de Javascript, se logra controlar el funcionamiento y entregar información valiosa para la vista. Buscamos un diseño limpio, fácil de entender, claro y modular, y utilizamos variables globales con el fin de utilizarlas entre flows distintos.
+
+## Programación JS
+Para lograr el funcionamiento de la aplicación web, escribimos más de 200 lineas de código JS que se puede encontrar en el directorio [del repositorio](https://github.com/juandavidpalomino/IoTProject1/tree/master/public_html), bajo el nombre de index.js. Se comentó y organizó para mejor visualización.
+
 ## Resultados
-Al final de 
+Al final del proyecto logramos alcanza las metas mínimas y aún avanzamos mucho más en tema de Interfaz Amigable, Fijar los límites de temperatura, 
+
+[[https://raw.githubusercontent.com/juandavidpalomino/IoTProject1/master/public_html/docs/doc22.png|alt=octocat]]
 foobar.pluralize('word') # returns 'words'
 foobar.pluralize('goose') # returns 'geese'
 foobar.singularize('phenomena') # returns 'phenomenon'
