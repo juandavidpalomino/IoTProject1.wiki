@@ -42,18 +42,8 @@ Como criterios de diseño, optamos por una infraestructura local, y le dimos ind
 Para lograr el funcionamiento de la aplicación web, escribimos más de 200 lineas de código JS que se puede encontrar en el directorio [del repositorio](https://github.com/juandavidpalomino/IoTProject1/tree/master/public_html), bajo el nombre de index.js. Se comentó y organizó para mejor visualización.
 
 ## Resultados
-Al final del proyecto logramos alcanza las metas mínimas y aún avanzamos mucho más en tema de Interfaz Amigable, Fijar los límites de temperatura, 
-
+Al final del proyecto logramos alcanza las metas mínimas y aún avanzamos mucho más en tema de Interfaz Amigable, Fijar los límites de temperatura, y más. 
 [[https://raw.githubusercontent.com/juandavidpalomino/IoTProject1/master/public_html/docs/doc22.png|alt=octocat]]
-foobar.pluralize('word') # returns 'words'
-foobar.pluralize('goose') # returns 'geese'
-foobar.singularize('phenomena') # returns 'phenomenon'
-```
 
-## Contributing
-Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
-
-Please make sure to update tests as appropriate.
-
-## License
-[MIT](https://choosealicense.com/licenses/mit/)
+## Créditos
+Realizado por Andrés Ortegón y Juan Palomino
